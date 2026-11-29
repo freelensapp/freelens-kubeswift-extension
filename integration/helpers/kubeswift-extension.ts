@@ -354,16 +354,17 @@ export async function installExtension({ window }: AppSession, { reinstall = fal
 export type ColorTheme = "Dark" | "Light";
 
 /**
- * Selects the colour theme in the application preferences and goes back to
- * `returnTo`, the route the caller was on (for a suite in a cluster, its
- * `/cluster/<id>`): the cluster's frame stays loaded meanwhile.
+ * Selects the variant of the theme, dark or light, in the Personalization tab
+ * of the preferences (Freelens 2.1 replaced the theme select of the Application
+ * tab with the theme and its variants) and goes back to `returnTo`, the route
+ * the caller was on (for a suite in a cluster, its `/cluster/<id>`): the
+ * cluster's frame stays loaded meanwhile.
  */
 export async function setColorTheme(window: Page, theme: ColorTheme, returnTo: string): Promise<void> {
-  await navigate(window, "/preferences/app");
+  await navigate(window, "/preferences/personalization");
 
-  const themeInput = await window.waitForSelector("#theme-input", { timeout: ELEMENT_TIMEOUT });
+  const variant = window.locator("#theme-variant .Radio", { hasText: new RegExp(`^${theme}$`) });
 
-  await themeInput.click();
-  await window.click(`.Select__option >> text="${theme}"`, { timeout: ELEMENT_TIMEOUT });
+  await variant.click({ timeout: ELEMENT_TIMEOUT });
   await navigate(window, returnTo);
 }
