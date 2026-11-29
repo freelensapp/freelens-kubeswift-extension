@@ -35,7 +35,8 @@ boundary).
 
 ## Requirements
 
-- **Freelens >= 2.0.0.** Versions 0.x of the extension are for Freelens 1.x.
+- **Freelens >= 2.1.0.** Freelens 2.0 needs version 1.0.0 of the extension.
+  Versions 0.x of the extension are for Freelens 1.x.
 - **Kubernetes >= 1.24.**
 - **KubeSwift v0.18.x.** The views track the v0.18.0 CRDs. The upstream API
   is `v1alpha1` and may change between KubeSwift releases; the extension
