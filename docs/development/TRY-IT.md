@@ -18,9 +18,9 @@ This procedure backs the per-milestone manual review gate described in
   extension; `corepack install` provides the right pnpm, see the README's
   "Build from the source" section), and `pnpm install` already run once in
   the repo
-- Freelens 2.0.0 or later installed. Until it is released, Freelens dev
-  from a checkout of `main` (`pnpm e2e:freelens`, see "Preparing the local
-  Freelens harness" below)
+- Freelens 2.1.0 or later installed, or Freelens dev from a checkout of
+  `main` (`pnpm e2e:freelens`, see "Preparing the local Freelens harness"
+  below)
 
 ## Quick start (macOS and Linux)
 

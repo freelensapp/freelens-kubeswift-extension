@@ -54,7 +54,7 @@ VMs), driven through Freelens dev by Playwright over CDP (layer 2).
 #### Prerequisites
 
 - A running Docker daemon, plus `kind` and `kubectl` on `PATH`.
-- A checkout of `freelensapp/freelens` at the tag `v2.0.0`, the release CI
+- A checkout of `freelensapp/freelens` at the tag `v2.1.0`, the release CI
   tests against, or at a later ref with the v2 extension API, in `./freelens`
   (gitignored) or wherever `FREELENS_DIR` points, with `pnpm install` and
   `pnpm build:resources` (kubectl and the cluster proxy) run there once.

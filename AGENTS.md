@@ -14,7 +14,7 @@ the example content has been removed and the KubeSwift views are being
 implemented milestone by milestone (see `docs/development/ROADMAP.md`).
 
 - **Language**: TypeScript 7.0.2
-- **Runtime**: Node.js >= 24.0.0, Freelens >= 2.0.0 (the v2 extension API)
+- **Runtime**: Node.js >= 24.0.0, Freelens >= 2.1.0 (the v2 extension API)
 - **Package manager**: pnpm 12.x (locked in `packageManager`)
 - **License**: MIT
 
