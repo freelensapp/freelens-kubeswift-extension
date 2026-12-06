@@ -139,9 +139,9 @@ kubectl exec -i -t -n <ns> <launcherPod> -c launcher -- \
 ```
 
 The wait loop is kept because upstream keeps it and it turns the one
-common race - attaching while the hypervisor is still creating the socket
-- into a wait instead of an error (digest A3.6). `socat` is in the
-  launcher image (digest A3).
+common race - attaching while the hypervisor is still creating the socket -
+into a wait instead of an error (digest A3.6). `socat` is in the
+launcher image (digest A3).
 
 **For a sandbox.** There is no socket to connect to and there never will
 be: for a sandbox the hypervisor is told to write the guest console **to
@@ -206,12 +206,12 @@ Freelens exports exactly two functions for this and no third
 
 Nothing else is exported: not the host's own `PodShellMenu`, not
 `dockStore`, not `TerminalApi`, not `WebSocketApi`, and no `pods/exec`
-client anywhere in `Renderer.K8sApi` (digest C1). So the brief's option 2
-- reusing the host's pod-shell affordance for an arbitrary pod - **is
+client anywhere in `Renderer.K8sApi` (digest C1). So the brief's option 2 -
+reusing the host's pod-shell affordance for an arbitrary pod - **is
 impossible as reuse**; what is reusable is its _recipe_, which is MIT,
-  and which this repository already has a precedent for restating rather
-  than importing (`components/pod-logs.ts` does exactly that for the
-  default-container rule).
+and which this repository already has a precedent for restating rather
+than importing (`components/pod-logs.ts` does exactly that for the
+default-container rule).
 
 The recipe (digest C2): compose the command line, `createTerminalTab`
 with a generated id and a title, `sendCommand(line, { enter: true, tabId })`.
