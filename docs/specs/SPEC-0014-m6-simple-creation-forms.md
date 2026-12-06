@@ -452,10 +452,10 @@ override it), `isKernelNode`, and `objectNameError`.
 `create-dialog.tsx` gains, in slice 1, a **quantity field** and an
 **object picker with T3 degradation** instantiated for storage classes
 and Secrets; in slice 2, a **key-in-object selector** that can never
-emit an empty name - the component upstream's UI does not have at all
-- and a **multi-line document field**. `ARCHITECTURE.md` gains the
-  files per slice, and `swiftseedprofile-v1alpha1.ts`'s header comment
-  is corrected in slice 2.
+emit an empty name - the component upstream's UI does not have at all -
+and a **multi-line document field**. `ARCHITECTURE.md` gains the
+files per slice, and `swiftseedprofile-v1alpha1.ts`'s header comment
+is corrected in slice 2.
 
 ### Implementation slices
 
